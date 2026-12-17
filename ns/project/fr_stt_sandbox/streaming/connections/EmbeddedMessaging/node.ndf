@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.fr_stt_sandbox.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">FR_STT_SandboxProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">FR_STT_SandboxProject.project.fr_stt_sandbox.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhp://stage00-dev5312404-um-0.int-dev5312404.svc.cluster.local:9000/</value>
+  <value name="clientId">EM4b9cf2d868e643b7bb811a0eaad5c717</value>
+  <value name="securityProtocol"></value>
+  <value name="keystoreAlias"></value>
+  <value name="keystoreKeyAlias"></value>
+  <value name="truststoreAlias"></value>
+  <value name="additionalProperties"></value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Stephane.Tailland@ibm.com</value>
+    <value name="modifiedBy">Stephane.Tailland@ibm.com</value>
+    <value name="createdDate">2026-12-17T15:30:09.181763705Z</value>
+    <value name="lastModifiedDate">2026-12-17T15:30:09.181763705Z</value>
+  </record>
+</Values>
